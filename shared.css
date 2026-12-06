@@ -21,3 +21,7 @@
 .image-lightbox{position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,.9);display:flex;align-items:center;justify-content:center;padding:30px}
 .image-lightbox img{max-width:min(90vw,900px);max-height:88vh;object-fit:contain;border:1px solid #806b3b;box-shadow:0 0 30px #000}
 .lightbox-close{position:absolute;top:18px;right:24px;background:#17150f;border:1px solid #806b3b;color:var(--bright);font-size:28px;line-height:1;padding:5px 12px;cursor:pointer}
+
+/* Navigation link styled to match terminal controls */
+.nav-link{display:inline-flex;align-items:center;justify-content:center;padding:10px 13px;border:1px solid var(--line);color:var(--bright);text-decoration:none;font-size:12px;letter-spacing:1px;font-weight:700;background:var(--panel)}.nav-link:hover{border-color:var(--bright);background:var(--panel2)}
+nav .nav-link.active,nav .nav-link:hover{background:#292215;border-color:var(--amber)}
