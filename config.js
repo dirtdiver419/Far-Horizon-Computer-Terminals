@@ -1,0 +1,2 @@
+// GM configuration: fill in passwords and the published Google Sheets CSV URL.
+window.FH_CONFIG={computerPasswords:{bridge:"test",operations:"test",engineering:"test"},diagnosticPasswords:{"bridge-telemetry":"test","bridge-comms":"test","eng-jump":"test","eng-maneuver":"test","eng-fusion":"test","eng-distribution":"test","eng-environment":"test","eng-sensor-comms":"test"},engineeringStatusCsvUrl:'https://docs.google.com/spreadsheets/d/e/2PACX-1vSL1FGzRxMEZl-ajO5LZ124DZ_ZkYWd-nZ4Qc02xqFDHI2dyZaakNi1UUTRfNNZK6dOhGHij4XAd9IB/pub?gid=0&single=true&output=csv'};
